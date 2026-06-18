@@ -1,4 +1,4 @@
-public class TutorOuvinte implements Ouvinte{
+public class TutorOuvinte implements OuvinteAtendimento {
     private String nome;
 
     public TutorOuvinte(String nome) {

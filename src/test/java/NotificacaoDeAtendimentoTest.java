@@ -7,7 +7,7 @@ import static org.junit.Assert.assertTrue;
 public class NotificacaoDeAtendimentoTest {
     private Atendimento atendimento;
 
-    private static class OuvinteEspiao implements Ouvinte {
+    private static class OuvinteEspiao implements OuvinteAtendimento {
         boolean foiNotificado = false;
         String situacaoRecebida = "";
 

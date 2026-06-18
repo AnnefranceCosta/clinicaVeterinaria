@@ -5,7 +5,6 @@ public class DescontoAnimalAdotado extends ServicoDecorator{
 
     @Override
     public float getValor() {
-        // Pega o valor do serviço interno e desconta 10%
         return this.servicoDecorado.getValor() * 0.90f;
     }
 

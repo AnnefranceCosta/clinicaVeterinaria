@@ -5,7 +5,6 @@ public class TaxaAtendimentoDomiciliar extends ServicoDecorator{
 
     @Override
     public float getValor() {
-        // Pega o valor do serviço interno e soma 50 reais
         return this.servicoDecorado.getValor() + 50.00f;
     }
 

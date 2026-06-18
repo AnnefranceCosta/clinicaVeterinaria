@@ -1,4 +1,4 @@
-public class VeterinarioOuvinte implements Ouvinte{
+public class VeterinarioOuvinte implements OuvinteAtendimento {
     @Override
     public void atualizar(Atendimento atendimento) {
         if (atendimento.getSituacao().getNomeSituacao().equals("Cancelado")) {

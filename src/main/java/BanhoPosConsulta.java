@@ -5,7 +5,6 @@ public class BanhoPosConsulta extends ServicoDecorator{
 
     @Override
     public float getValor() {
-        // Pega o valor do serviço interno e soma o preço do banho
         return this.servicoDecorado.getValor() + 40.00f;
     }
 

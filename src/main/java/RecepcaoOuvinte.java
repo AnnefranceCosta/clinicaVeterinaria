@@ -1,4 +1,4 @@
-public class RecepcaoOuvinte implements Ouvinte{
+public class RecepcaoOuvinte implements OuvinteAtendimento {
     @Override
     public void atualizar(Atendimento atendimento) {
         if (atendimento.getSituacao().getNomeSituacao().equals("Finalizado")) {

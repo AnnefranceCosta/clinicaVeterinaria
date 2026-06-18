@@ -5,7 +5,7 @@ public class Atendimento {
     private Tutor tutor;
     private Animal animal;
     private SituacaoAtendimento situacao;
-    private List<Ouvinte> ouvintes = new ArrayList<>();
+    private List<OuvinteAtendimento> ouvinteAtendimentos = new ArrayList<>();
 
     private ServicoVeterinario servico;
 
@@ -28,12 +28,12 @@ public class Atendimento {
         return this.servico.getDescricao();
     }
 
-    public void adicionarOuvinte(Ouvinte ouvinte) {
-        this.ouvintes.add(ouvinte);
+    public void adicionarOuvinte(OuvinteAtendimento ouvinteAtendimento) {
+        this.ouvinteAtendimentos.add(ouvinteAtendimento);
     }
 
     public void notificarOuvintes() {
-        for (Ouvinte o : ouvintes) o.atualizar(this);
+        for (OuvinteAtendimento o : ouvinteAtendimentos) o.atualizar(this);
     }
 
     public void setSituacao(SituacaoAtendimento situacao) {
